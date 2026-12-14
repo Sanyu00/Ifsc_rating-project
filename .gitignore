@@ -1,0 +1,29 @@
+# Raw data (download from Kaggle, see README)
+data/
+*.csv
+*.sqlite
+*.zip
+
+# Cached results
+*.pkl
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Personal files, drafts and notes (not part of the public project)
+dissertaion_data/
+notebooks/
+*.docx
+*.pptx
+*.pdf
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
